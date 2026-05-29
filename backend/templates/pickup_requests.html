@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+
+{% block title %}Pickup Requests{% endblock %}
+
+{% block content %}
+<div class="panel-grid">
+    <section class="form-card glass-card">
+        <h1>Pickup Request</h1>
+        <form action="" method="post">
+            <label>Address</label>
+            <input type="text" name="address" placeholder="Warehouse or pickup location" required />
+            <label>Recyclable items</label>
+            <input type="text" name="recyclables" placeholder="Batteries, electronics, plastics" required />
+            <label>Preferred date</label>
+            <input type="date" name="preferred_date" required />
+            <button type="submit" class="btn-primary">Request Pickup</button>
+        </form>
+    </section>
+
+    <section class="panel-card glass-card">
+        <h2>Existing Requests</h2>
+        {% if pickup_requests %}
+        <ul class="list-panel">
+            {% for request in pickup_requests %}
+            <li class="list-item">
+                <strong>{{ request.recyclables or request.description }}</strong>
+                <span>{{ request.preferred_date or request.requested_at }}</span>
+            </li>
+            {% endfor %}
+        </ul>
+        {% else %}
+        <p>No pickup requests found yet.</p>
+        {% endif %}
+    </section>
+</div>
+{% endblock %}

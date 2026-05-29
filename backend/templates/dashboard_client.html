@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+
+{% block title %}Client Dashboard{% endblock %}
+
+{% block content %}
+<div class="panel-grid">
+    <section class="panel-card glass-card">
+        <h2>Client Portal</h2>
+        <p>Track your pickup requests, rewards, and recycling stats.</p>
+        <div class="panel-actions">
+            <a href="{{ url_for('workflows.pickup_requests') }}">Submit Pickup</a>
+            <a href="{{ url_for('reports.reports_overview') }}">My Recycling Reports</a>
+        </div>
+    </section>
+    <section class="panel-card glass-card">
+        <h2>Your Impact</h2>
+        <ul>
+            <li>Recycled items: 7</li>
+            <li>Reward balance: 1,200 points</li>
+            <li>Sustainability score: 89</li>
+        </ul>
+    </section>
+</div>
+{% endblock %}

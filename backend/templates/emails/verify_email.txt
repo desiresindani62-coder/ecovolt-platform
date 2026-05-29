@@ -1,0 +1,5 @@
+Open the following link to verify your EcoVolt account:
+
+{{ verify_url }}
+
+If you did not create an account, ignore this message.

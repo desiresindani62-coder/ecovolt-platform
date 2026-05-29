@@ -1,0 +1,44 @@
+```html
+{% extends "base.html" %}
+
+{% block title %}Login{% endblock %}
+
+{% block content %}
+<div class="form-card glass-card">
+    <h1>EcoVolt Login</h1>
+
+    <form action="" method="POST">
+
+        {{ form.hidden_tag() }}
+
+        <label>Email</label>
+        <input 
+            type="email" 
+            name="email" 
+            placeholder="name@company.com" 
+            required
+        />
+
+        <label>Password</label>
+        <input 
+            type="password" 
+            name="password" 
+            placeholder="••••••••" 
+            required
+        />
+
+        <button type="submit" class="btn-primary">
+            Login
+        </button>
+
+    </form>
+
+    <p class="small-text">
+        New to EcoVolt?
+        <a href="{{ url_for('auth.register') }}">
+            Register here
+        </a>.
+    </p>
+</div>
+{% endblock %}
+```

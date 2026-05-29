@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+
+{% block title %}Reports{% endblock %}
+
+{% block content %}
+<div class="panel-card glass-card">
+    <h1>Reports</h1>
+    <pre>{{ reports | tojson(indent=2) }}</pre>
+</div>
+{% endblock %}

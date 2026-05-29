@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+
+{% block title %}Recycling Staff Dashboard{% endblock %}
+
+{% block content %}
+<div class="panel-grid">
+    <section class="panel-card glass-card">
+        <h2>Recycling Staff</h2>
+        <p>Track collection rounds, processing loads, and job assignments.</p>
+        <div class="panel-actions">
+            <a href="{{ url_for('workflows.pickup_requests') }}">Today's Requests</a>
+            <a href="{{ url_for('notifications.notifications_overview') }}">Notifications</a>
+        </div>
+    </section>
+    <section class="panel-card glass-card">
+        <h2>Team Progress</h2>
+        <ul>
+            <li>Completed pickups: 23</li>
+            <li>Scheduled routes: 8</li>
+            <li>Safety alerts: 0</li>
+        </ul>
+    </section>
+</div>
+{% endblock %}

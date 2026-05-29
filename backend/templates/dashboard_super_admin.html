@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+
+{% block title %}Super Admin Dashboard{% endblock %}
+
+{% block content %}
+<div class="panel-grid">
+    <section class="panel-card glass-card">
+        <h2>Super Admin Controls</h2>
+        <p>Manage companies, user roles, system-wide configuration, and enterprise reporting.</p>
+        <div class="panel-actions">
+            <a href="{{ url_for('reports.reports_overview') }}">View Reports</a>
+            <a href="{{ url_for('notifications.notifications_overview') }}">System Notifications</a>
+        </div>
+    </section>
+    <section class="panel-card glass-card">
+        <h2>Key Metrics</h2>
+        <ul>
+            <li>Enterprise fleets: 14</li>
+            <li>Active pickups: 42</li>
+            <li>Material recycled: 11.8 tons</li>
+        </ul>
+    </section>
+</div>
+{% endblock %}

@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+
+{% block title %}Register{% endblock %}
+
+{% block content %}
+
+<div class="form-card glass-card">
+
+    <h1>Create EcoVolt Account</h1>
+
+    <form method="POST" enctype="multipart/form-data">
+
+        {{ form.hidden_tag() }}
+
+        <label>First Name</label>
+        {{ form.first_name(class="form-control") }}
+
+        <label>Last Name</label>
+        {{ form.last_name(class="form-control") }}
+
+        <label>Username</label>
+        {{ form.username(class="form-control") }}
+
+        <label>Email</label>
+        {{ form.email(class="form-control") }}
+
+        <label>Password</label>
+        {{ form.password(class="form-control") }}
+
+        <label>Confirm Password</label>
+        {{ form.confirm_password(class="form-control") }}
+
+        <label>Profile Image</label>
+        {{ form.profile_image(class="form-control") }}
+
+        <br>
+
+        {{ form.submit(class="btn-primary") }}
+
+    </form>
+
+</div>
+
+{% endblock %}

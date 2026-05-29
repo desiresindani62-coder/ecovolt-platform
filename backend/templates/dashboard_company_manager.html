@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+
+{% block title %}Company Manager Dashboard{% endblock %}
+
+{% block content %}
+<div class="panel-grid">
+    <section class="panel-card glass-card">
+        <h2>Company Manager</h2>
+        <p>Oversee recycling partners, pickup campaigns, and client progress.</p>
+        <div class="panel-actions">
+            <a href="{{ url_for('workflows.pickup_requests') }}">Pickup Workflow</a>
+            <a href="{{ url_for('reports.reports_overview') }}">Business Reports</a>
+        </div>
+    </section>
+    <section class="panel-card glass-card">
+        <h2>Live Analytics</h2>
+        <ul>
+            <li>Pending approvals: 9</li>
+            <li>Client satisfaction: 94%</li>
+            <li>Reward redemptions: 31</li>
+        </ul>
+    </section>
+</div>
+{% endblock %}

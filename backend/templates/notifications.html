@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+
+{% block title %}Notifications{% endblock %}
+
+{% block content %}
+<div class="panel-card glass-card">
+    <h1>Notifications</h1>
+    <div class="list-panel">
+        {% if notifications %}
+            {% for note in notifications %}
+                <article class="list-item">
+                    <h3>{{ note.title }}</h3>
+                    <p>{{ note.body or note.message }}</p>
+                    <span class="tag">{{ note.type or "info" }}</span>
+                </article>
+            {% endfor %}
+        {% else %}
+            <p>No notifications are available right now.</p>
+        {% endif %}
+    </div>
+</div>
+{% endblock %}
